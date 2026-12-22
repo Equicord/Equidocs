@@ -51,7 +51,8 @@ export default defineConfig({
     image: {
         remotePatterns: [
             { protocol: "https", hostname: "avatars.githubusercontent.com" },
-            { protocol: "https", hostname: "cdn.nest.rip" }
+            { protocol: "https", hostname: "cdn.nest.rip" },
+            { protocol: "https", hostname: "cdn.discordapp.com" }
         ]
     }
 });
